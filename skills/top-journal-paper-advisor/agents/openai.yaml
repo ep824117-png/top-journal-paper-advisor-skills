@@ -1,0 +1,4 @@
+interface:
+  display_name: "Top Journal Paper Advisor"
+  short_description: "论文诊断、GAP核查、方法审计、证据链检查与顶刊修改建议"
+  default_prompt: "Use $top-journal-paper-advisor to diagnose this paper and produce reviewer-style top-journal revision advice."
